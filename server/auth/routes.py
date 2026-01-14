@@ -1,8 +1,8 @@
 from fastapi import APIRouter, HTTPException, Depends
 from fastapi.security import HTTPBasic, HTTPBasicCredentials
 
-from models import SignupModel
-from hash_pass import hash_password, verify_password
+from auth.models import SignupModel
+from auth.hash_pass import hash_password, verify_password
 from config.db import users_collection
 
 router = APIRouter()

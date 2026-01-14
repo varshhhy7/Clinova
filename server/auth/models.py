@@ -1,6 +1,6 @@
 from pydantic import BaseModel
 
-class SignupModeL(BaseModel):
+class SignupModel(BaseModel):
     username: str
-    email: str
     password: str
+    role: str
